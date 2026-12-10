@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oneid"
+version = "0.1.0"
+description = "Standing-policy cryptographic identity and delegation protocol for AI agents"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = [
+    "cryptography>=38.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
